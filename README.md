@@ -5,7 +5,7 @@ Developer and content creator focused on frontend architecture and experimental 
 ---
 
 ### 💻 About Me
-* **Developer:** Building random, functional apps—usually driven by curiosity or a specific problem I want to solve.
+* **Developer:** Building random, functional apps.
 * **YouTube:** I share my process and tech insights over at **[Raft the Crab](https://www.youtube.com/@raftthecrab)**.
 * **Focus:** Heavily invested in the **TypeScript** ecosystem, specifically frontend performance and UI/UX.
 
