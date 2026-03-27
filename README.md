@@ -19,8 +19,8 @@ Developer and content creator focused on frontend architecture and experimental 
 ### 📈 GitHub Metrics
 &nbsp;
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=raft-the-crab&show_icons=true&theme=transparent&hide_border=true" alt="Raft's Stats" width="400" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=raft-the-crab&layout=compact&theme=transparent&hide_border=true" alt="Top Languages" width="300" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Raft-The-Crab&show_icons=true&theme=transparent&hide_border=true" alt="Raft's Stats" width="400" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Raft-The-Crab&layout=compact&theme=transparent&hide_border=true" alt="Top Languages" width="300" />
 </p>
 
 ### 📫 Connect
