@@ -17,8 +17,8 @@ Frontend Architect focused on **TypeScript** ecosystems and experimental app dev
 
 ### 📈 GitHub Metrics
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Raft-The-Crab&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="400" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raft-The-Crab&layout=compact&theme=tokyonight&hide_border=true" width="300" />
+  <img src="https://github-readme-stats-re-alpha.vercel.app/api?username=Raft-The-Crab&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="400" />
+  <img src="https://github-readme-stats-re-alpha.vercel.app/api/top-langs/?username=Raft-The-Crab&layout=compact&theme=tokyonight&hide_border=true" width="300" />
 </p>
 
 ### 🔥 Achievement Streak
@@ -37,12 +37,16 @@ Frontend Architect focused on **TypeScript** ecosystems and experimental app dev
 
 ### 📫 Connect with Me
 
-<a href="https://www.youtube.com/@raftthecrab">
-  <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
-</a>
-<img src="https://github.com/Raft-The-Crab.png?size=50" width="50" style="border-radius:50%;" /> 
-<a href="https://github.com/Raft-The-Crab">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+<p align="center">
+  <a href="https://www.youtube.com/@raftthecrab">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" height="35" />
+  </a>
+  &nbsp;
+  <img src="https://github.com/Raft-The-Crab.png" width="40" height="40" style="border-radius:50%;" />
+  &nbsp;
+  <a href="https://github.com/Raft-The-Crab">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" height="35" />
+  </a>
+</p>
 
 </div>
