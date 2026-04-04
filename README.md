@@ -7,8 +7,6 @@ Frontend Architect focused on **TypeScript** ecosystems and experimental app dev
 
 ---
 
-</div>
-
 ### 💻 About Me
 * ⚡ **Focus:** React performance, UI/UX, and exploring low-level tools like Zig and Rust.
 
@@ -17,38 +15,34 @@ Frontend Architect focused on **TypeScript** ecosystems and experimental app dev
 
 ---
 
-### 📈 GitHub Metrics (Fix attempt: Cache-Busted)
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Raft-The-Crab&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&cb=1" alt="Raft's Stats" width="400" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raft-The-Crab&layout=compact&theme=tokyonight&hide_border=true&cb=1" alt="Top Languages" width="300" />
+### 📈 GitHub Metrics
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Raft-The-Crab&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="400" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raft-The-Crab&layout=compact&theme=tokyonight&hide_border=true" width="300" />
 </p>
 
 ### 🔥 Achievement Streak
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Raft-The-Crab&theme=tokyonight&hide_border=true&cb=1" alt="Achievement Streak" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Raft-The-Crab&theme=tokyonight&hide_border=true" alt="Streak" />
 
 ---
 
-### 🎮 Contribution Snake (Easter Egg)
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Raft-The-Crab/Raft-The-Crab/output/github-contribution-grid-snake.svg" alt="Snake animation" width="100%" />
-</div>
+### 🎮 Contribution Snake
+<img src="https://raw.githubusercontent.com/Raft-The-Crab/Raft-The-Crab/output/github-contribution-grid-snake.svg" alt="Snake animation" width="100%" />
 
 ---
 
 ### 🎥 Latest from YouTube
-*No videos fetched yet! (Ensure your YouTube workflow is running.)*
+*No videos fetched yet!*
 ---
 
-<div align="center">
+### 📫 Connect with Me
 
-### 📫 Connect with Me (Custom Badges)
-
-<a href="https://www.youtube.com/@raftthecrab" target="_blank">
-  <img src="https://custom-icon-badges.herokuapp.com/badge/Raft%20The%20Crab-FF0000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=000000" alt="Raft The Crab YouTube" />
+<a href="https://www.youtube.com/@raftthecrab">
+  <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
 </a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://github.com/Raft-The-Crab" target="_blank">
-  <img src="https://custom-icon-badges.herokuapp.com/badge/Raft--The--Crab-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=24292e" alt="Raft-The-Crab GitHub" />
+<img src="https://github.com/Raft-The-Crab.png?size=50" width="50" style="border-radius:50%;" /> 
+<a href="https://github.com/Raft-The-Crab">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </div>
