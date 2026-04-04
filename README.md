@@ -8,7 +8,7 @@ Frontend Architect focused on **TypeScript** ecosystems and experimental app dev
 ---
 
 ### 💻 About Me
-* ⚡ **Focus:** React performance, UI/UX, and exploring low-level tools like Zig and Rust.
+* ⚡ **Focus:** React performance, UI/UX, and a vibe coder for Youtube videos. 
 
 ### 🛠 Tech Stack
 <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" /> <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" /> <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" /> <img src="https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" />
