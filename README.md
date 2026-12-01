@@ -16,7 +16,7 @@
           <img src="https://img.shields.io/badge/Discord-raftthecrab-1a1b26?style=for-the-badge&logo=discord&logoColor=7aa2f7" alt="Discord" />
         </a>
       </p>
-      <h3>🛠 Tech Stack</h3>
+      <h3>🛠 Tech Stack:</h3>
       <p>
         <img src="https://img.shields.io/badge/C%2B%2B-1a1b26?style=for-the-badge&logo=c%2B%2B&logoColor=00599C" alt="C++" />
         <img src="https://img.shields.io/badge/Go-1a1b26?style=for-the-badge&logo=go&logoColor=00ADD8" alt="Go" />
