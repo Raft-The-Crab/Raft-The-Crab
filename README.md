@@ -29,11 +29,21 @@
         <li><b>tools:</b> git • docker • linux • cmake • blender</li>
       </ul>
     </td>
-    <td width="45%" valign="middle" align="center">
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=Raft-The-Crab&theme=github-dark-blue&hide_border=true&background=0d1117&ring=3fb950&fire=3fb950&currStreakLabel=e6edf3" width="100%" alt="GitHub Streak" />
+    <td width="45%" valign="middle">
+      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&pause=1000&color=3FB950&vCenter=true&width=350&height=150&lines=%24+whoami%3A+raft-the-crab;%24+stack%3A+c%2B%2B+%2F+go+%2F+rust+%2F+ts+%2F+py+%2F+kt;%24+building%3A+pokox+(game+engine);%24+focus%3A+systems+%26+tooling" width="100%" alt="Live Terminal" />
     </td>
   </tr>
 </table>
+
+<br />
+
+### featured
+
+<p>
+  <a href="https://github.com/Raft-The-Crab/pokox">
+    <img src="https://github-readme-stats-re-alpha.vercel.app/api/pin/?username=Raft-The-Crab&repo=pokox&theme=github_dark&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=3fb950&text_color=8b949e" alt="pokox" />
+  </a>
+</p>
 
 <br />
 
