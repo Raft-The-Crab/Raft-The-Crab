@@ -1,25 +1,42 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:161b22,50:1f2937,100:0d1117&height=160&section=header&text=Raft-The-Crab&fontSize=38&fontColor=e6edf3&fontAlignY=45&desc=Developer&descAlignY=66&descSize=16" width="100%" alt="Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:161b22,100:0d1117&height=150&section=header&text=Raft-The-Crab&fontSize=38&fontColor=e6edf3&fontAlignY=45&desc=Developer&descAlignY=68&descSize=16" width="100%" alt="Banner" />
 </div>
 
 <p align="center">
-  <a href="https://github.com/Raft-The-Crab">github</a> • <a href="https://www.youtube.com/@raftthecrab">youtube</a> • <a href="https://discord.com/users/1369198282856730664">discord: raftthecrab</a>
+  <a href="https://github.com/Raft-The-Crab">
+    <img src="https://img.shields.io/badge/GitHub-0d1117?style=flat-square&logo=github&logoColor=e6edf3" alt="GitHub" />
+  </a>
+  <a href="https://www.youtube.com/@raftthecrab">
+    <img src="https://img.shields.io/badge/YouTube-0d1117?style=flat-square&logo=youtube&logoColor=f85149" alt="YouTube" />
+  </a>
+  <a href="https://discord.com/users/1369198282856730664">
+    <img src="https://img.shields.io/badge/Discord-raftthecrab-0d1117?style=flat-square&logo=discord&logoColor=58a6ff" alt="Discord" />
+  </a>
 </p>
 
----
+<br />
 
-### core skills
+<table width="100%">
+  <tr>
+    <td width="55%" valign="top">
+      <h3>core skills</h3>
+      <p>
+        <img src="https://skillicons.dev/icons?i=cpp,go,ts,py,rust,kotlin&theme=dark" alt="Core Skills" />
+      </p>
+      <ul>
+        <li><b>languages:</b> c++ • go • typescript • python • rust • kotlin</li>
+        <li><b>domains:</b> systems • graphics • backend • tooling</li>
+        <li><b>tools:</b> git • docker • linux • cmake • blender</li>
+      </ul>
+    </td>
+    <td width="45%" valign="middle" align="center">
+      <img src="https://github-readme-streak-stats.herokuapp.com/?user=Raft-The-Crab&theme=github-dark-blue&hide_border=true&background=0d1117&ring=3fb950&fire=3fb950&currStreakLabel=e6edf3" width="100%" alt="GitHub Streak" />
+    </td>
+  </tr>
+</table>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=cpp,go,ts,py,rust,kotlin&theme=dark" alt="Core Skills" />
-</p>
-
-* **languages:** c++ • go • typescript • python • rust • kotlin
-* **systems & graphics:** c++20 • opengl / vulkan • custom bytecode vms • deterministic math • networking
-* **tools & workflow:** git • docker • linux • cmake • blender
-
----
+<br />
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Raft-The-Crab&bg_color=0d1117&color=58a6ff&line=3fb950&point=e6edf3&area=true&hide_border=true" width="100%" alt="Contribution Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Raft-The-Crab&bg_color=0d1117&color=8b949e&line=3fb950&point=e6edf3&area=true&hide_border=true&custom_title=contribution%20activity" width="100%" alt="Contribution Graph" />
 </div>
