@@ -39,11 +39,15 @@
 
 ### featured
 
-<p>
-  <a href="https://github.com/Raft-The-Crab/pokox">
-    <img src="https://github-readme-stats-re-alpha.vercel.app/api/pin/?username=Raft-The-Crab&repo=pokox&theme=github_dark&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=3fb950&text_color=8b949e" alt="pokox" />
-  </a>
-</p>
+<table width="100%">
+  <tr>
+    <td width="100%">
+      <a href="https://github.com/Raft-The-Crab/pokox"><b>pokox</b></a> &nbsp;<code>C++20</code> <code>VM</code> <code>Engine</code>
+      <br />
+      <sub>Custom 3D game engine with a sandboxed bytecode VM, deterministic math, and custom networking layer.</sub>
+    </td>
+  </tr>
+</table>
 
 <br />
 
