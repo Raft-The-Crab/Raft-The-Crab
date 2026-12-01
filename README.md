@@ -1,7 +1,6 @@
 <div align="center">
 
 # 🦀 Raft-The-Crab
-**Developer | Content Creator**
 
 ---
 
